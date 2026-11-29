@@ -1,5 +1,7 @@
 # OpenRouter Video for ComfyUI
 
+![OpenRouter Video for ComfyUI - One Node. Many Models. Built for ComfyUI by ARENAS lab.](docs/assets/product/openrouter-video-cover.gif)
+
 ARENAS®lab / CREATIVE TOOLS · 001 · Public Beta 1
 
 **One node. Many models. Your workflow.**
