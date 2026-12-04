@@ -26,7 +26,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/consumerexperience/ComfyUI-OpenRouter-Video"
+Repository = "https://github.com/arenas-lab/ComfyUI-OpenRouter-Video"
 
 [project.optional-dependencies]
 dev = [
