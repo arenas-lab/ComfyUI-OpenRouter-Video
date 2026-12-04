@@ -114,7 +114,7 @@ def test_official_release_identity_is_owned_only_by_app_identity() -> None:
     referer_owners = {
         name
         for name, text in sources.items()
-        if "https://github.com/consumerexperience/ComfyUI-OpenRouter-Video" in text
+        if "https://github.com/arenas-lab/ComfyUI-OpenRouter-Video" in text
     }
     assert referer_owners == {"app_identity.py"}
 

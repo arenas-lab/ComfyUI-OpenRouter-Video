@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Propose the canonical OpenRouter application Referer migration to the ARENAS®lab
+  GitHub repository (ENG-ATTR-001). The title, category, request authorization,
+  billing and recovery policy are unchanged. The protected Public Beta 1 is unchanged.
+
 ## 0.1.0-rc.2 — local RC identity reconciliation
 
 - Assign the reviewed Naming / First-Run UX / OAuth candidate its own RC identity.

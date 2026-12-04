@@ -7,7 +7,7 @@ from typing import Final
 
 APP_TITLE: Final = "OpenRouter Video for ComfyUI"
 APP_CATEGORIES: Final = ("video-gen",)
-APP_REFERER: Final = "https://github.com/consumerexperience/ComfyUI-OpenRouter-Video"
+APP_REFERER: Final = "https://github.com/arenas-lab/ComfyUI-OpenRouter-Video"
 APP_REFERER_STATUS: Final = "FROZEN_RELEASE_IDENTITY"
 
 
