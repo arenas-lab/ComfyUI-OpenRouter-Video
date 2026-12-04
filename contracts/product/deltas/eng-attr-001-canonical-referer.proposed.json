@@ -1,0 +1,41 @@
+{
+  "protocol": "openrouter-video-contract-delta",
+  "schema_version": 1,
+  "delta_id": "eng-attr-001-canonical-referer-proposed",
+  "baseline_checkpoint": "package-02-public-beta-v1",
+  "baseline_sha": "26d396c555c44f988ccb18a5f96fe8ee1e814fc9",
+  "risk_tier": "C",
+  "intended_delta": [
+    "Replace the compiled OpenRouter AppIdentity Referer only, after architecture and release review; preserve package metadata as a separate change."
+  ],
+  "allowed_semantic_changes": [
+    {
+      "path": "/surfaces/product_owned/AppIdentity/src~01openrouter_video~01app_identity_py",
+      "operations": [
+        "replace"
+      ],
+      "reason": "ENG-ATTR-001 permits changing only the frozen Referer literal in the centralized AppIdentity module."
+    }
+  ],
+  "protected_surfaces": [
+    "/surfaces/product_owned"
+  ],
+  "expected_components": [
+    "src/openrouter_video/app_identity.py",
+    "tests/contract/test_architecture_boundaries.py",
+    "tests/contract/test_openrouter_video_corpus.py",
+    "tests/fixtures/identity.py",
+    "tests/unit/test_app_identity.py",
+    "CHANGELOG.md",
+    "docs/adr/README.md",
+    "docs/adr/ADR-033-canonical-openrouter-application-referer.md"
+  ],
+  "required_gates": [
+    "baseline_declaration",
+    "semantic_diff",
+    "negative_space_tests",
+    "architecture_release_review",
+    "explicit_high_risk_approval"
+  ],
+  "unexpected_scope_policy": "STOP_AND_REPORT"
+}

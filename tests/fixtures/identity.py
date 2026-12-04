@@ -9,7 +9,7 @@ TEST_APP_IDENTITY = AppIdentity(
 )
 
 EXPECTED_RELEASE_IDENTITY = AppIdentity(
-    referer="https://github.com/consumerexperience/ComfyUI-OpenRouter-Video",
+    referer="https://github.com/arenas-lab/ComfyUI-OpenRouter-Video",
     title="OpenRouter Video for ComfyUI",
     categories=("video-gen",),
 )

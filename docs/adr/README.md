@@ -9,3 +9,7 @@ Narrow additive implementation clarifications accepted for Headless Core II:
 - [ADR-029 — Durable Definite Submit Rejection](ADR-029-durable-definite-submit-rejection.md)
 - [ADR-030 — Evidence-Backed Capability Overlay](ADR-030-evidence-backed-capability-overlay.md)
 - [ADR-031 — Capability-Driven Inference Methods and Multimodal References](ADR-031-capability-driven-inference-methods-and-multimodal-references.md)
+
+Proposed:
+
+- [ADR-033 - Canonical OpenRouter application Referer](ADR-033-canonical-openrouter-application-referer.md)

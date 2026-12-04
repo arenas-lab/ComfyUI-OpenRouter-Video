@@ -33,7 +33,7 @@ def test_identity_is_immutable_and_contains_only_project_metadata() -> None:
 
 
 def test_production_identity_is_the_exact_frozen_release_identity() -> None:
-    assert APP_REFERER == "https://github.com/consumerexperience/ComfyUI-OpenRouter-Video"
+    assert APP_REFERER == "https://github.com/arenas-lab/ComfyUI-OpenRouter-Video"
     assert APP_REFERER_STATUS == "FROZEN_RELEASE_IDENTITY"
     assert OFFICIAL_APP_IDENTITY == EXPECTED_RELEASE_IDENTITY
     assert OFFICIAL_APP_IDENTITY is identity_module.OFFICIAL_APP_IDENTITY

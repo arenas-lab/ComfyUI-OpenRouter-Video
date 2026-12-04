@@ -231,7 +231,7 @@ def test_all_canonical_operations_have_exact_policy_owned_attribution() -> None:
     asyncio.run(run())
     scenario.assert_complete()
     expected = {
-        "HTTP-Referer": "https://github.com/consumerexperience/ComfyUI-OpenRouter-Video",
+        "HTTP-Referer": "https://github.com/arenas-lab/ComfyUI-OpenRouter-Video",
         "X-OpenRouter-Title": "OpenRouter Video for ComfyUI",
         "X-OpenRouter-Categories": "video-gen",
     }
